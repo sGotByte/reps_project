@@ -90,5 +90,5 @@ tests/e2e/              สคริปต์ทดสอบการทำง�
 
 ## ผู้พัฒนา
 
-Pongsathorn S.
-Sutthiruk P.
+- Pongsathorn S.
+- Sutthiruk P.
