@@ -90,4 +90,5 @@ tests/e2e/              สคริปต์ทดสอบการทำง�
 
 ## ผู้พัฒนา
 
-GOD & LUN
+Pongsathorn S.
+Sutthiruk P.
